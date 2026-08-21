@@ -1,0 +1,89 @@
+Customer Service FAQ and Common Inquiries
+
+1. Order Status and Tracking
+Q: How do I track my order?
+A: Log into your account, go to "My Orders", click on the order number to see tracking information. You'll also receive tracking details via email once shipped.
+
+Q: My order shows "Delivered" but I haven't received it. What should I do?
+A: Check with neighbors, look around your property, and contact the carrier using the tracking number. If still not found, contact us within 48 hours.
+
+Q: Can I change my shipping address after placing an order?
+A: Address changes can only be made within 2 hours of order placement. After that, contact customer service immediately.
+
+2. Payment and Billing
+Q: What payment methods do you accept?
+A: We accept credit cards (Visa, MasterCard, American Express), PayPal, Apple Pay, Google Pay, and bank transfers.
+
+Q: Why was my payment declined?
+A: Common reasons include insufficient funds, incorrect billing information, or security flags. Contact your bank or try a different payment method.
+
+Q: Can I use multiple payment methods for one order?
+A: Currently, we only accept one payment method per order.
+
+3. Product Information
+Q: Are product images accurate?
+A: We strive for accuracy but minor color variations may occur due to display settings. Read product descriptions for detailed specifications.
+
+Q: How do I know if a product is in stock?
+A: Stock availability is shown on the product page. If out of stock, you can sign up for restock notifications.
+
+Q: Can I cancel a backordered item?
+A: Yes, you can cancel backordered items anytime before they ship through your account or by contacting customer service.
+
+4. Account Management
+Q: How do I reset my password?
+A: Click "Forgot Password" on the login page, enter your email, and follow the instructions sent to your email.
+
+Q: Can I merge multiple accounts?
+A: Yes, contact customer service with your account details and we can merge them for you.
+
+Q: How do I update my email address?
+A: Go to Account Settings > Profile Information to update your email address.
+
+5. Shipping and Delivery
+Q: What are your shipping options?
+A: Standard (5-7 business days), Express (2-3 business days), and Next Day (1 business day). Shipping costs vary by location and weight.
+
+Q: Do you ship internationally?
+A: Yes, we ship to most countries. International shipping times and costs vary by destination.
+
+Q: Can I pick up my order in-store?
+A: Select "Pickup" at checkout if available in your area. You'll receive a notification when ready for pickup.
+
+6. Returns and Exchanges
+Q: What is your return policy?
+A: Most items can be returned within 30 days of delivery. See our detailed Refund Policy for specific conditions.
+
+Q: How do I initiate a return?
+A: Go to "My Orders", select the order, click "Return Item", and follow the instructions.
+
+Q: Can I exchange an item for a different size/color?
+A: Yes, exchanges are available within 30 days if the new item is in stock.
+
+7. Technical Support
+Q: The website isn't loading properly. What should I do?
+A: Try clearing your browser cache, disabling extensions, or try a different browser. If issues persist, contact technical support.
+
+Q: I can't complete checkout. Help!
+A: Ensure all required fields are filled, payment information is correct, and try a different browser or device.
+
+8. Promotions and Discounts
+Q: Can I use multiple coupon codes?
+A: Only one coupon code can be used per order unless otherwise specified.
+
+Q: Do price adjustments apply if an item goes on sale?
+A: Price adjustments are available within 7 days of purchase if the item goes on sale. Contact customer service with your order number.
+
+9. Privacy and Security
+Q: Is my personal information secure?
+A: Yes, we use industry-standard encryption and security measures to protect your data.
+
+Q: Will you share my information with third parties?
+A: We only share information necessary for order fulfillment and as required by law. See our Privacy Policy for details.
+
+10. Contact Information
+- Customer Service Hours: 24/7
+- Email: support@example.com
+- Phone: 1-800-XXX-XXXX
+- Live Chat: Available on website
+- Social Media: @companyname on Twitter, Facebook, Instagram
